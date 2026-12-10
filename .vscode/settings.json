@@ -49,6 +49,10 @@
   "[vue]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
+<<<<<<< HEAD
   "typescript.tsdk": "node_modules/typescript/lib",
   "claudeCode.hideOnboarding": true
+=======
+  "typescript.tsdk": "node_modules/typescript/lib"
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
 }
